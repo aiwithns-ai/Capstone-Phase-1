@@ -1,0 +1,5 @@
+model,n,mae,ci95,mse,r2
+Human baseline,100,87.62,24.16,22872,0.069
+Neural network,200,75.21,11.51,12558,0.429
+GPT-6 Luna (reasoning: none),200,45.09,10.54,7820,0.644
+GPT-5.1 (reasoning: high),200,43.48,9.26,6357,0.711

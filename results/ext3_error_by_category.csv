@@ -1,0 +1,33 @@
+model,category,n,MAE ($)
+Random forest,Appliances,20,82.25508999999998
+Random forest,Automotive,204,108.47586078431374
+Random forest,Cell_Phones_and_Accessories,50,30.975635999999977
+Random forest,Electronics,223,71.58550134529148
+Random forest,Musical_Instruments,51,91.97023137254901
+Random forest,Office_Products,89,46.88024157303368
+Random forest,Tools_and_Home_Improvement,239,80.04146276150627
+Random forest,Toys_and_Games,124,44.44660161290318
+kNN (5 similar),Appliances,20,62.53080000000001
+kNN (5 similar),Automotive,204,106.28048039215686
+kNN (5 similar),Cell_Phones_and_Accessories,50,26.82776
+kNN (5 similar),Electronics,223,68.52165919282513
+kNN (5 similar),Musical_Instruments,51,104.92898039215686
+kNN (5 similar),Office_Products,89,49.95885393258427
+kNN (5 similar),Tools_and_Home_Improvement,239,79.50434309623431
+kNN (5 similar),Toys_and_Games,124,42.91085483870968
+GPT-4o-mini zero-shot,Appliances,20,39.894
+GPT-4o-mini zero-shot,Automotive,204,90.67774509803922
+GPT-4o-mini zero-shot,Cell_Phones_and_Accessories,50,21.6572
+GPT-4o-mini zero-shot,Electronics,223,60.61560538116592
+GPT-4o-mini zero-shot,Musical_Instruments,51,52.43058823529412
+GPT-4o-mini zero-shot,Office_Products,89,38.901348314606736
+GPT-4o-mini zero-shot,Tools_and_Home_Improvement,239,54.700627615062764
+GPT-4o-mini zero-shot,Toys_and_Games,124,22.10758064516129
+GPT-4o-mini + retrieval,Appliances,20,32.848499999999994
+GPT-4o-mini + retrieval,Automotive,204,85.15323529411766
+GPT-4o-mini + retrieval,Cell_Phones_and_Accessories,50,27.5242
+GPT-4o-mini + retrieval,Electronics,223,55.033946188340806
+GPT-4o-mini + retrieval,Musical_Instruments,51,54.61411764705882
+GPT-4o-mini + retrieval,Office_Products,89,37.798202247191014
+GPT-4o-mini + retrieval,Tools_and_Home_Improvement,239,49.01794979079498
+GPT-4o-mini + retrieval,Toys_and_Games,124,21.403306451612906

@@ -1,0 +1,5 @@
+price_band,Random forest,kNN (5 similar),GPT-4o-mini zero-shot,GPT-4o-mini + retrieval
+<$25,45.2,41.4,7.5,12.6
+$25–100,41.3,43.3,4.5,12.4
+$100–300,-14.7,12.7,-17.7,-8.5
+$300+,-262.9,-184.3,-87.3,-101.9

@@ -1,0 +1,11 @@
+# Secrets: never upload
+.env
+
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large generated files (can be recreated by notebook 03)
+results/emb_*.npy
