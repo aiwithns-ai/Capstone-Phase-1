@@ -39,3 +39,4 @@ Create a `.env` file with `HF_TOKEN` and `OPENAI_API_KEY`. On macOS, XGBoost nee
 ## Outputs
 - `results/`: all metrics (CSV), per-product predictions, cached LLM answers
 - `figures/`: charts used in the report
+# Capstone-Phase-1
