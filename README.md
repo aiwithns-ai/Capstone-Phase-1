@@ -5,7 +5,7 @@
 How well can a model price a product from its text description alone, and do you really need an expensive frontier LLM to do it?
 I benchmarked **16 approaches** on **22,000 Amazon products**, from bag-of-words tree ensembles to GPT-5.1, under one fair evaluation protocol.
 
-📄 [**Full report (PDF)**](report/Capstone_Phase1_Report.pdf) · 🎥 [**Video walkthrough**](https://youtu.be/4C60GkQ9HtM) · 🌐 [Portfolio](https://naman-portfolio-d1zc.vercel.app/)
+🎥 [**Video walkthrough**](https://youtu.be/4C60GkQ9HtM) · 🌐 [Portfolio](https://naman-portfolio-d1zc.vercel.app/)
 
 ---
 
